@@ -1,0 +1,18 @@
+{
+  "bracket": {
+    "width": 0.164,
+    "depth": 0.128,
+    "height": 0.108,
+    "thickness": 0.0125,
+    "hole_radius": 0.0085,
+    "holes_per_side": 2
+  },
+  "hydrant": {
+    "radius": 0.112,
+    "height": 0.92,
+    "outlet_radius": 0.081,
+    "outlet_reach": 0.105,
+    "bolts": 6,
+    "segments": 24
+  }
+}

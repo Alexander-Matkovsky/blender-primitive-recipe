@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.blend1
+
+# private preparation, not part of the published project
+MESSAGE-DRAFT.md
+HOW-IT-WORKS.md

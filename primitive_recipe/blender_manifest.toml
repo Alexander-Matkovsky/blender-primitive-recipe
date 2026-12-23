@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "primitive_recipe"
+version = "1.0.0"
+name = "Primitive Recipe"
+tagline = "Build, check and log low-poly models made of primitives"
+maintainer = "Alexander Matkovsky"
+type = "add-on"
+tags = ["Mesh", "Add Mesh", "Import-Export"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read reference masks and logs, write exported models and reports"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".DS_Store"]

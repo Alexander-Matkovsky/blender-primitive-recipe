@@ -1,0 +1,86 @@
+{
+  "asset": "AST_0001_bracket_v01",
+  "passed": true,
+  "checks": [
+    {
+      "name": "Watertight",
+      "passed": true,
+      "detail": "0 non-manifold edges"
+    },
+    {
+      "name": "No loose points",
+      "passed": true,
+      "detail": "0 points without a face"
+    },
+    {
+      "name": "Normals outward",
+      "passed": true,
+      "detail": "0 edges between opposite normals, volume 484.5 cm3"
+    },
+    {
+      "name": "No flat faces",
+      "passed": true,
+      "detail": "0 faces without area"
+    },
+    {
+      "name": "One solid piece",
+      "passed": true,
+      "detail": "1 separate pieces"
+    },
+    {
+      "name": "No self-intersection",
+      "passed": true,
+      "detail": "0 crossing triangle pairs"
+    },
+    {
+      "name": "Triangle budget",
+      "passed": true,
+      "detail": "576 triangles, limit 2000"
+    },
+    {
+      "name": "UV map",
+      "passed": true,
+      "detail": "0 faces without UV area"
+    },
+    {
+      "name": "Scale applied",
+      "passed": true,
+      "detail": "object scale 1.000 x 1.000 x 1.000"
+    },
+    {
+      "name": "Real-world size",
+      "passed": true,
+      "detail": "16.4 x 12.8 x 10.8 cm"
+    },
+    {
+      "name": "Stands on the floor",
+      "passed": true,
+      "detail": "lowest point at 0.00 cm"
+    },
+    {
+      "name": "Materials",
+      "passed": true,
+      "detail": "0 faces without a material"
+    },
+    {
+      "name": "File name",
+      "passed": true,
+      "detail": "AST_0001_bracket_v01"
+    },
+    {
+      "name": "Every step works",
+      "passed": true,
+      "detail": "steps with no or wrong effect: none"
+    },
+    {
+      "name": "Matches its log",
+      "passed": true,
+      "detail": "same geometry as the log"
+    }
+  ],
+  "silhouette_match": {
+    "front": 0.9955,
+    "right": 0.9982,
+    "top": 0.9995
+  }
+}

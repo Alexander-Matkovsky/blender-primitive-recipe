@@ -1,0 +1,437 @@
+{
+  "schema": "primitive-recipe-log/1",
+  "created_utc": "2026-12-23T12:46:38+00:00",
+  "blender": "5.2.5 LTS",
+  "units": {
+    "length": "metre",
+    "angle": "degree",
+    "up": "Z"
+  },
+  "recipe": "bracket",
+  "params": {
+    "width": 0.16394531726837158,
+    "depth": 0.12812499701976776,
+    "height": 0.10777343809604645,
+    "thickness": 0.012531249783933163,
+    "hole_radius": 0.008500000461935997,
+    "holes_per_side": 2
+  },
+  "steps": [
+    {
+      "index": 1,
+      "name": "l_profile",
+      "op": "add",
+      "shape": "prism",
+      "size": {
+        "outline": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0.107773
+          ],
+          [
+            -0.012531,
+            0.107773
+          ],
+          [
+            -0.012531,
+            0.012531
+          ],
+          [
+            -0.128125,
+            0.012531
+          ],
+          [
+            -0.128125,
+            0
+          ]
+        ],
+        "depth": 0.163945
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material": "painted",
+      "result": {
+        "vertices": 12,
+        "faces": 8,
+        "volume_cm3": 458.884,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "name": "rib",
+      "op": "add",
+      "shape": "prism",
+      "size": {
+        "outline": [
+          [
+            -0.0062655,
+            0.0062655
+          ],
+          [
+            -0.0062655,
+            0.09160705
+          ],
+          [
+            -0.012531,
+            0.09160705
+          ],
+          [
+            -0.10890624999999998,
+            0.012531
+          ],
+          [
+            -0.10890624999999998,
+            0.0062655
+          ]
+        ],
+        "depth": 0.012531
+      },
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material": "painted",
+      "result": {
+        "vertices": 18,
+        "faces": 11,
+        "volume_cm3": 506.6332,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "name": "floor_hole_left_1",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        -0.02519225,
+        -0.08419927999999999,
+        0.0062655
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 50,
+        "faces": 29,
+        "volume_cm3": 503.8615,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "name": "wall_hole_left_1",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        -0.02519225,
+        -0.0062655,
+        0.07158104
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 82,
+        "faces": 47,
+        "volume_cm3": 501.0897,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "name": "floor_hole_left_2",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        -0.06304575,
+        -0.08419927999999999,
+        0.0062655
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 114,
+        "faces": 65,
+        "volume_cm3": 498.318,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "name": "wall_hole_left_2",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        -0.06304575,
+        -0.0062655,
+        0.07158104
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 146,
+        "faces": 83,
+        "volume_cm3": 495.5462,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "name": "floor_hole_right_1",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        0.02519225,
+        -0.08419927999999999,
+        0.0062655
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 178,
+        "faces": 101,
+        "volume_cm3": 492.7745,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "name": "wall_hole_right_1",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        0.02519225,
+        -0.0062655,
+        0.07158104
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 210,
+        "faces": 119,
+        "volume_cm3": 490.0028,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "name": "floor_hole_right_2",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        0.06304575,
+        -0.08419927999999999,
+        0.0062655
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 242,
+        "faces": 137,
+        "volume_cm3": 487.231,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "name": "wall_hole_right_2",
+      "op": "cut",
+      "shape": "cylinder",
+      "size": {
+        "radius": 0.0085,
+        "depth": 0.016531,
+        "segments": 16
+      },
+      "location": [
+        0.06304575,
+        -0.0062655,
+        0.07158104
+      ],
+      "rotation": [
+        90.0,
+        0.0,
+        0.0
+      ],
+      "material": "steel",
+      "result": {
+        "vertices": 274,
+        "faces": 155,
+        "volume_cm3": 484.4593,
+        "bounds_min": [
+          -0.081973,
+          -0.128125,
+          0.0
+        ],
+        "bounds_max": [
+          0.081973,
+          0.0,
+          0.107773
+        ]
+      }
+    }
+  ],
+  "fingerprint": "38b7cc3caabedef6",
+  "asset": "AST_0001_bracket_v01"
+}

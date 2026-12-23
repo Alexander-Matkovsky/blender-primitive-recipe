@@ -1,0 +1,36 @@
+{
+  "schema": "primitive-recipe-reference/1",
+  "recipe": "bracket",
+  "views": [
+    {
+      "view": "front",
+      "mask": "front_mask.png",
+      "rgb": "front_rgb.png",
+      "metres_per_pixel": 0.0003683593851746991,
+      "center": [
+        0.0,
+        0.054
+      ]
+    },
+    {
+      "view": "right",
+      "mask": "right_mask.png",
+      "rgb": "right_rgb.png",
+      "metres_per_pixel": 0.0003683593851746991,
+      "center": [
+        -0.064,
+        0.054
+      ]
+    },
+    {
+      "view": "top",
+      "mask": "top_mask.png",
+      "rgb": "top_rgb.png",
+      "metres_per_pixel": 0.0003683593851746991,
+      "center": [
+        0.0,
+        -0.064
+      ]
+    }
+  ]
+}
